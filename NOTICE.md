@@ -1,6 +1,6 @@
 # Third-party notice
 
-The drawing in `mango-market/index.html` was made with, and includes styles from, [Anatomy](https://github.com/wheresryan22/anatomy), used under this license:
+The drawing in `mango-market/index.html` was made with, and includes styles from, [Anatomy](https://github.com/wheresryan22/anatomy), used under this license. Two of its files are also in `mango-market/source/kit/`:
 
 MIT License
 

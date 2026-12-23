@@ -22,11 +22,17 @@ A toy market cart teaches times, share and take away. Children fill crates to mu
 
 ### Open the game
 
-1. Open [`mango-market/index.html`](mango-market/index.html) on GitHub and click the **Download raw file** button.
-2. Open the downloaded file in a current web browser, such as Chrome, Edge, Firefox or Safari. It works offline.
-3. Choose **English**, **Tagalog**, **Português** or **Español** at the top of the page.
+Open **[the game's web page](https://davidwisniewski001.github.io/Multiplication-Division-Games/)** on any iPad, phone, tablet or computer. Then choose **English**, **Tagalog**, **Português** or **Español** at the top.
 
-On an iPhone or iPad, a downloaded file may open only as a preview in which the buttons do not work. Use a computer or an Android device instead.
+### Install it for offline play
+
+Do this once with internet. After that the game works without it.
+
+- **iPad or iPhone:** open the page in Safari. Tap the **Share** button (a square with an arrow), then **Add to Home Screen**, then **Add**. Open it once from the new icon before you go offline.
+- **Android:** open the page in Chrome. Tap the menu (three dots), then **Add to Home screen** or **Install app**.
+- **Computer:** in Chrome or Edge, click the install icon in the address bar.
+
+An installed game updates itself the next time it is opened with internet.
 
 ### Work a market day
 

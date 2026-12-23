@@ -1,5 +1,6 @@
 // Builds ../index.html. Run: node build.mjs
 import { readFileSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { SVG, GEO } from "./art.mjs";
 const rd = (f) => readFileSync(new URL(f, import.meta.url), "utf8");
 // fonts, drawing and base styles are shared with "Hop on, hop off"
@@ -34,7 +35,11 @@ ${SHIRT.map((c, i) => `[data-who="${i}"] .shirt{${tone(c)}}`).join("\n")}
 #shopper .in{transform-origin:center;animation:nod 3.4s ease-in-out infinite}@keyframes nod{50%{transform:translateY(-3px)}}
 .crate .in{transition:transform .18s}.crate.count .in{transform:translateY(-12px)}.crate use{transition:transform .15s}.crate use.up{transform:translateY(-14px)}
 #jumps{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 7px;min-height:2.1em;font-size:19px;line-height:1.4}#jumps i{font-style:normal;font-size:15px;color:var(--b)}#jumps b{background:var(--panel);border-radius:9px;padding:1px 9px}
-#ans{width:2.1em}.seg3{display:grid!important;grid-template-columns:repeat(3,1fr)}.seg3 button{padding:6px 4px}#tpick{grid-template-columns:1fr 1fr!important}
+#ans{width:2.1em}#off{font-size:15px;text-align:center}#gbody .get+p{margin-bottom:8px}
+/* older iPads: no subgrid before iPadOS 16, no <dialog> before 15.4, no clamp() before 13.4 */
+@supports not (grid-template-rows:subgrid){#story{grid-template-rows:auto}#story>div{display:block;grid-row:auto}#story>div>div,#story form{display:block}#story small{display:block;margin-top:4px}}
+#guide:not([open]){display:none}#guide.plain{position:fixed;left:0;right:0;top:4vh;margin:0 auto;z-index:20;box-shadow:0 0 0 100vmax #0d1330b3}
+@supports not (width:clamp(1px,2px,3px)){h1{font-size:36px}#story p{font-size:19px}#story .n{font-size:46px}}.seg3{display:grid!important;grid-template-columns:repeat(3,1fr)}.seg3 button{padding:6px 4px}#tpick{grid-template-columns:1fr 1fr!important}
 .lv{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:10px}.lv h3{margin:0!important}.row button{touch-action:manipulation;user-select:none;-webkit-user-select:none}
 @media(max-width:640px){#jumps{font-size:16px}#jumps i{font-size:13px}#story .n{font-size:34px}#card{padding:4px 2px 8px}#fig{width:104%;margin-left:-2%}}
 `;
@@ -44,6 +49,9 @@ const html = `<!DOCTYPE html>
 <meta name="claude:search" content="A free game for children aged 7 and 8 that explains multiplication, division and subtraction with a toy mango cart. Children fill crates to multiply, share a basket equally to divide, and sell mangoes to subtract. Four market days, three levels and a free mode up to 100. Switches between English, Tagalog, Portuguese and Spanish. Also: times tables, maths game.">
 <meta name="description" content="A free game about multiplication, division and subtraction for children aged 7 and 8, in English, Tagalog, Portuguese and Spanish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#7fcf8a" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#12332f" media="(prefers-color-scheme:dark)">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mango Market">
 <style>${styles[0]}</style>
 <!-- The drawing styles below come from Anatomy, copyright (c) 2026 Ryan, MIT License: https://github.com/wheresryan22/anatomy -->
 <style>${styles[1]}</style>
@@ -65,7 +73,7 @@ const html = `<!DOCTYPE html>
 <div id="tries"><h3 data-t="try"></h3><div class="two"></div></div>
 <div class="two"><button id="quiz" data-t="quiz"></button><button id="words" data-t="words"></button></div>
 </div>
-<div class="two"><button id="voice"></button><button id="sound"></button></div><button id="again" data-t="again"></button>
+<div class="two"><button id="voice"></button><button id="sound"></button></div><button id="again" data-t="again"></button><button id="inst" hidden></button><p id="off" hidden></p>
 </div></section>
 <section class="low"><div class="w" id="low"></div></section>
 </main>
@@ -75,4 +83,7 @@ const GEO = ${JSON.stringify(GEO)};
 ${rd("lang.js")}
 ${rd("game.js")}</script></body></html>
 `;
-writeFileSync(new URL("../index.html", import.meta.url), html); console.log("Built index.html,", html.length, "characters");
+writeFileSync(new URL("../index.html", import.meta.url), html);
+// a new build gets a new cache name, so installed copies update themselves
+const version = createHash("sha256").update(html).digest("hex").slice(0, 10);
+writeFileSync(new URL("../sw.js", import.meta.url), rd("sw.js").replace("VERSION", version)); console.log("Built index.html,", html.length, "characters");

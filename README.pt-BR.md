@@ -22,11 +22,17 @@ Um carrinho de feira de brinquedo ensina a multiplicar, repartir e tirar. As cri
 
 ### Abra o jogo
 
-1. Abra [`mango-market/index.html`](mango-market/index.html) no GitHub e clique no botão **Download raw file**.
-2. Abra o arquivo baixado em um navegador atual, como Chrome, Edge, Firefox ou Safari. Funciona sem internet.
-3. Escolha **Português**, **English**, **Tagalog** ou **Español** no alto da página.
+Abra a **[página do jogo](https://davidwisniewski001.github.io/Multiplication-Division-Games/)** em qualquer iPad, celular, tablet ou computador. Depois escolha **Português**, **English**, **Tagalog** ou **Español** no alto.
 
-No iPhone ou iPad, o arquivo pode abrir só como prévia, e os botões não funcionam. Use um computador ou um aparelho Android.
+### Instale para jogar sem internet
+
+Faça isto uma vez com internet. Depois, o jogo funciona sem ela.
+
+- **iPad ou iPhone:** abra a página no Safari. Toque em **Compartilhar** (um quadrado com uma seta), depois em **Adicionar à Tela de Início** e em **Adicionar**. Abra uma vez pelo ícone novo antes de ficar sem internet.
+- **Android:** abra a página no Chrome. Toque no menu (três pontos) e depois em **Adicionar à tela inicial** ou **Instalar app**.
+- **Computador:** no Chrome ou no Edge, clique no ícone de instalar na barra de endereço.
+
+O jogo instalado se atualiza sozinho na próxima vez que for aberto com internet.
 
 ### Trabalhe um dia na feira
 

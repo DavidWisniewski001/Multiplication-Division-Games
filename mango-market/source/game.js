@@ -45,10 +45,12 @@ function makeDay(day, lvl) {
 let st = { lang: "en", op: "x", a: 4, b: 6, v: 0, quiz: false, voice: true, sound: true, mode: "day", day: 0, lvl: 1, stop: 0, orders: null, free: { op: "x", a: 4, b: 6 }, won: [], paint: 0 };
 try { st = { ...st, ...JSON.parse(localStorage.getItem("mango1") || "{}") }; } catch {}
 // when opened as a Claude artifact, keep the place across an update
-const hot = self.claude?.hot;
-if (hot?.data?.lang) st = { ...st, ...hot.data };
-hot?.snapshot?.(() => st);
+const hot = self.claude && self.claude.hot;
+if (hot && hot.data && hot.data.lang) st = { ...st, ...hot.data };
+if (hot && hot.snapshot) hot.snapshot(() => st);
 if (!st.orders) st.orders = makeDay(st.day, st.lvl);
+const home = matchMedia("(display-mode:standalone)").matches || navigator.standalone === true;
+let offline = false, box = null, installed = false;
 let typed = false, guess = null, asking = false, done = 0, busy = false, answered = false, run = 0, picks = [], msg = null, steps = [], fill = [], bk = 0, bag = 0, shown = [];
 const calm = matchMedia("(prefers-reduced-motion:reduce)");
 const T = () => L[st.lang], total = () => result(st.op, st.a, st.b);
@@ -78,7 +80,7 @@ function needle() {
 function weigh(n) {
   dialTo = n; if (dialOn) return; if (calm.matches) { dial = n; return needle(); }
   dialOn = true; let last;
-  const tick = (t) => { const dt = Math.min(.05, (t - (last ?? t)) / 1000); last = t; dial += (dialTo - dial) * (1 - Math.exp(-dt * 7)); if (Math.abs(dialTo - dial) < .05) { dial = dialTo; dialOn = false; } needle(); if (dialOn) requestAnimationFrame(tick); };
+  const tick = (t) => { const dt = Math.min(.05, (t - (last === undefined ? t : last)) / 1000); last = t; dial += (dialTo - dial) * (1 - Math.exp(-dt * 7)); if (Math.abs(dialTo - dial) < .05) { dial = dialTo; dialOn = false; } needle(); if (dialOn) requestAnimationFrame(tick); };
   requestAnimationFrame(tick);
 }
 const onCart = () => fill.reduce((x, y) => x + y, 0);
@@ -93,7 +95,7 @@ function lay() {
   steps = stepsOf(op, a, b); fill = startFill(op, a); bk = op === "x" ? a * b : op === "d" ? a : 0; bag = 0;
   for (let i = 0; i < 10; i++) { $("c" + i).classList.toggle("off", i >= n); if (i < 5) $("h" + i).classList.toggle("off", i >= n); }
   $("bk").classList.toggle("off", op === "m"); $("bag").classList.toggle("off", op !== "m");
-  $("fly").replaceChildren(); $("shopper").dataset.who = st.mode === "day" ? st.orders[st.stop].who : 0; $("shopper").classList.toggle("off", st.mode !== "day");
+  $("fly").textContent = ""; $("shopper").dataset.who = st.mode === "day" ? st.orders[st.stop].who : 0; $("shopper").classList.toggle("off", st.mode !== "day");
   draw();
 }
 function fly(from, to, delay, id) {
@@ -103,7 +105,7 @@ function fly(from, to, delay, id) {
     let t0; const p0 = xy(from), p1 = xy(to), lift = 70;
     const step = (t) => {
       if (id !== run) { u.remove(); return res(); }
-      t0 ??= t + delay; const q = Math.min(1, (t - t0) / 480);
+      if (t0 === undefined) t0 = t + delay; const q = Math.min(1, (t - t0) / 480);
       if (q >= 0) { if (!u.parentNode) $("fly").append(u); const e = q * q * (3 - 2 * q); u.setAttribute("x", (p0[0] + (p1[0] - p0[0]) * e).toFixed(1)); u.setAttribute("y", (p0[1] + (p1[1] - p0[1]) * e - lift * 4 * e * (1 - e)).toFixed(1)); }
       if (q < 1) requestAnimationFrame(step); else { u.remove(); res(); }
     };
@@ -217,7 +219,7 @@ function text() {
     if (op === "m" && (busy || done)) el.textContent = hide ? "?" : steps.slice(0, done).some((s) => s.moves[0][0] === i) || i < crates ? fillAt(i) : "";
   }
   const big = op === "d" ? (hide ? null : done) : hide ? null : op === "x" ? done * b : done ? steps[done - 1].n : a;
-  $("bnum").textContent = big ?? "?"; fit($("bnum"), 35, 19); $("bword").textContent = big === null ? "?" : N(big); fit($("bword"), 80, 13);
+  $("bnum").textContent = big === null ? "?" : big; fit($("bnum"), 35, 19); $("bword").textContent = big === null ? "?" : N(big); fit($("bword"), 80, 13);
   $("bkn").textContent = op === "d" ? a - done * b : ""; fit($("bkn"), 22, 13); $("bk").querySelector(".tagc").classList.toggle("off", op !== "d");
   $("bagn").textContent = op === "m" ? steps.slice(0, done).reduce((x, s) => x + s.jump, 0) : ""; $("cname").textContent = t.cart; fit($("cname"), 84, 11.5);
   // the jumps, written down
@@ -235,9 +237,10 @@ function text() {
   $("card").ariaLabel = t.pic; $("quiz").setAttribute("aria-pressed", st.quiz);
   $("sound").textContent = st.sound ? t.soundOn : t.soundOff; $("sound").setAttribute("aria-pressed", st.sound);
   const v = voiceFor(); $("voice").disabled = !v; $("voice").setAttribute("aria-pressed", !!v && st.voice); $("voice").textContent = !v ? t.noVoice : st.voice ? t.voiceOn : t.voiceOff;
+  $("inst").hidden = !offline || home || installed; $("inst").textContent = t.install; $("off").hidden = !offline; $("off").textContent = t.saved;
   $("ask").hidden = !ask; $("q").textContent = t.ask[op];
   if (ask) $("opts").innerHTML = picks.map((p) => `<button data-n="${p}"${busy ? " disabled" : ""}>${p}</button>`).join("");
-  if ($("low").dataset.l !== st.lang) { $("low").innerHTML = t.low; $("gbody").innerHTML = t.guide; $("low").dataset.l = st.lang; }
+  if ($("low").dataset.l !== st.lang) { $("low").innerHTML = t.low; $("gbody").innerHTML = t.guide + t.get; $("low").dataset.l = st.lang; }
   try { localStorage.setItem("mango1", JSON.stringify(st)); } catch {}
 }
 const TICK = `<svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 8.5l3.4 3.5L13 4.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
@@ -283,7 +286,7 @@ function confetti() {
   for (let i = 0; i < 70; i++) { const b = document.createElement("div"); b.className = "bit"; b.style.cssText = `left:${Math.random() * 100}%;background:${["#ffcb2e", "#e8472b", "#2a5bd0", "#e65fa8", "#3f9a52"][i % 5]};animation-delay:${Math.random() * .9}s;--dx:${Math.random() * 120 - 60}px;--r:${Math.random() * 900}deg`; $("card").append(b); setTimeout(() => b.remove(), 4000); }
 }
 let ac;
-function audio() { try { ac ??= new AudioContext(); ac.resume(); } catch {} }
+function audio() { try { if (!ac) ac = new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); } catch {} }
 function note(f, at = 0, len = .16, type = "triangle", vol = .16) {
   if (!ac || !st.sound) return;
   const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at;
@@ -296,9 +299,13 @@ const pop = (n) => note(262 * 2 ** (([0, 2, 4, 7, 9][n % 5] + 12 * (n / 5 | 0)) 
 const chime = (big) => (big ? [523, 659, 784, 1047, 784, 1047, 1319] : [523, 659, 784]).forEach((f, i) => note(f, i * .12, .3));
 
 /* ---- buttons ---- */
-$("help").onclick = () => { $("guide").showModal(); $("guide").scrollTop = 0; };
-$("gx").onclick = () => $("guide").close();
-$("guide").onclick = (e) => { if (e.target === $("guide")) $("guide").close(); };
+// iPads from before 2022 have no <dialog>, so it is shown as a plain panel there
+const modal = typeof $("guide").showModal === "function";
+function openGuide(install) { if (modal) $("guide").showModal(); else { $("guide").setAttribute("open", ""); $("guide").classList.add("plain"); } $("guide").scrollTop = 0; if (install) document.querySelector("#gbody .get").scrollIntoView(); }
+function closeGuide() { if (modal) $("guide").close(); else $("guide").removeAttribute("open"); }
+$("help").onclick = () => openGuide(false);
+$("gx").onclick = closeGuide;
+$("guide").onclick = (e) => { if (e.target === $("guide")) closeGuide(); };
 $("mt").onclick = () => { if (st.mode !== "day") { st.mode = "day"; load(); reset(); } };
 $("mf").onclick = () => { if (st.mode !== "free") { st.mode = "free"; setFree(st.free); } };
 $("tpick").onclick = (e) => { if (e.target.dataset.i) goDay(+e.target.dataset.i); };
@@ -335,4 +342,16 @@ $("card").onclick = () => { audio(); play(false); };
 $("card").onkeydown = (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); if (!e.repeat) { audio(); play(false); } } };
 try { speechSynthesis.addEventListener("voiceschanged", () => text()); } catch {}
 if (st.mode === "day") load();
-needle(); lay(); text(); document.fonts?.ready.then(text);
+needle(); lay(); text(); if (document.fonts) document.fonts.ready.then(text);
+
+/* ---- install on a phone, tablet or computer, then play with no internet ---- */
+if (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+  if ("serviceWorker" in navigator && window === window.top) {
+    navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => { offline = true; text(); }).catch(() => {});
+    if (navigator.storage && navigator.storage.persist && home) navigator.storage.persist().catch(() => {});
+  }
+}
+// Chrome and Edge hand over their own install box; on an iPad the steps are shown instead
+addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); box = e; text(); });
+addEventListener("appinstalled", () => { box = null; installed = true; text(); });
+$("inst").onclick = () => { if (box) { const b = box; box = null; b.prompt(); b.userChoice.then(() => text(), () => {}); return; } openGuide(true); };

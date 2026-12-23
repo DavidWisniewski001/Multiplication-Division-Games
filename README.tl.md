@@ -22,11 +22,17 @@ Isang laruang kariton ang nagtuturo ng ×, ÷ at −. Pinupuno ng mga bata ang m
 
 ### Buksan ang laro
 
-1. Buksan ang [`mango-market/index.html`](mango-market/index.html) dito sa GitHub at i-click ang **Download raw file**.
-2. Buksan ang na-download na file sa bagong bersyon ng web browser, gaya ng Chrome, Edge, Firefox o Safari. Gumagana ito kahit walang internet.
-3. Piliin ang **Tagalog**, **English**, **Português** o **Español** sa itaas ng pahina.
+Buksan ang **[web page ng laro](https://davidwisniewski001.github.io/Multiplication-Division-Games/)** sa kahit anong iPad, telepono, tablet o computer. Saka piliin ang **Tagalog**, **English**, **Português** o **Español** sa itaas.
 
-Sa iPhone o iPad, maaaring preview lang ang lumabas at hindi gumana ang mga button. Gumamit na lang ng computer o Android.
+### I-install para sa offline na laro
+
+Gawin ito nang isang beses habang may internet. Pagkatapos, gagana ang laro kahit walang internet.
+
+- **iPad o iPhone:** buksan ang page sa Safari. Pindutin ang **Share** (parisukat na may arrow), saka **Add to Home Screen**, saka **Add**. Buksan muna ito nang isang beses mula sa bagong icon bago mawalan ng internet.
+- **Android:** buksan ang page sa Chrome. Pindutin ang menu (tatlong tuldok), saka **Add to Home screen** o **Install app**.
+- **Computer:** sa Chrome o Edge, i-click ang icon ng install sa address bar.
+
+Kusang nag-a-update ang naka-install na laro sa susunod na buksan ito nang may internet.
 
 ### Magtinda sa palengke
 

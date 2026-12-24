@@ -10,6 +10,8 @@ Juegos de navegador que ayudan a los niños a aprender a multiplicar, dividir y 
 
 Un carrito de mercado de juguete enseña a multiplicar, repartir y quitar. Los niños llenan cajas para multiplicar, reparten una canasta por igual para dividir y venden mangos para restar. Cada parte de la frase está encima de su parte de la cuenta. Hecho para niños de 7 y 8 años.
 
+**[Mira el video](mango-market/promo/es/mango-market-video.mp4)** · [Videos e imágenes para compartir](mango-market/promo/README.md)
+
 - Español, inglés, tagalo y portugués de Brasil, con un selector en la parte de arriba
 - Cuatro días de mercado con cinco clientes cada uno: llenar (×), repartir (÷), vender (−) y mezclado
 - Tres niveles, con cuentas nuevas cada vez

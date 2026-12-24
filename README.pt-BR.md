@@ -10,6 +10,8 @@ Jogos de navegador que ajudam as crianças a aprender a multiplicar, dividir e s
 
 Um carrinho de feira de brinquedo ensina a multiplicar, repartir e tirar. As crianças enchem caixas para multiplicar, repartem um cesto igualmente para dividir e vendem mangas para subtrair. Cada parte da frase fica acima da sua parte da conta. Feito para crianças de 7 e 8 anos.
 
+**[Assista ao vídeo](mango-market/promo/pt-BR/mango-market-video.mp4)** · [Vídeos e imagens para compartilhar](mango-market/promo/README.md)
+
 - Português do Brasil, inglês, tagalo e espanhol, com um seletor no alto da página
 - Quatro dias de feira com cinco clientes cada: encher (×), repartir (÷), vender (−) e misturado
 - Três níveis, com contas novas a cada vez

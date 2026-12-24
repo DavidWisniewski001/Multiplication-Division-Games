@@ -10,6 +10,8 @@ Mga laro sa web browser na tumutulong sa mga bata na matuto ng multiplication, d
 
 Isang laruang kariton ang nagtuturo ng ×, ÷ at −. Pinupuno ng mga bata ang mga kahon para mag-multiply, hinahati nang pantay ang laman ng basket para mag-divide, at nagbebenta ng mangga para magbawas. Ang bawat bahagi ng pangungusap ay nasa itaas ng katapat nitong numero. Para ito sa mga batang 7 at 8 taong gulang.
 
+**[Panoorin ang video](mango-market/promo/tl/mango-market-video.mp4)** · [Mga video at larawang maibabahagi](mango-market/promo/README.md)
+
 - Tagalog, English, Portuguese ng Brazil at Spanish, at mapipili ang wika sa itaas
 - Apat na araw ng tinda na may tig-limang mamimili: punuin (×), hatiin (÷), benta (−) at halo-halo
 - Tatlong antas, at bago ang mga numero sa bawat laro

@@ -10,6 +10,8 @@ Browser games that help children learn to multiply, divide and subtract. For you
 
 A toy market cart teaches times, share and take away. Children fill crates to multiply, share a basket equally to divide, and sell mangoes to subtract. Each part of the story sentence sits above its part of the sum. Made for children aged 7 and 8.
 
+**[Watch the video](mango-market/promo/en/mango-market-video.mp4)** · [Videos and pictures to share](mango-market/promo/README.md)
+
 - English, Tagalog, Brazilian Portuguese and Spanish, with a switch at the top
 - Four market days of five shoppers each: filling (×), sharing (÷), selling (−) and mixed
 - Three levels, with new sums every time

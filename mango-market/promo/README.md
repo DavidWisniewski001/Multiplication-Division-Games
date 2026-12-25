@@ -1,6 +1,6 @@
 # Mango Market videos and pictures
 
-Free to share. Post them, print them, or send them to a family or a teacher. The videos are 42 seconds long and show real play with the game's own sounds.
+These show the first version of the game, with a flat picture. Free to share. Post them, print them, or send them to a family or a teacher. The videos are 42 seconds long and show real play with the game's own sounds.
 
 | English | Tagalog | Português | Español |
 | --- | --- | --- | --- |

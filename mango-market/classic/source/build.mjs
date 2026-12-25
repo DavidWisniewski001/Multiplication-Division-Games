@@ -1,6 +1,5 @@
 // Builds ../index.html. Run: node build.mjs
 import { readFileSync, writeFileSync } from "node:fs";
-import { createHash } from "node:crypto";
 import { SVG, GEO } from "./art.mjs";
 const rd = (f) => readFileSync(new URL(f, import.meta.url), "utf8");
 // fonts, drawing and base styles are shared with "Hop on, hop off"
@@ -49,7 +48,7 @@ const html = `<!DOCTYPE html>
 <meta name="claude:search" content="A free game for children aged 7 and 8 that explains multiplication, division and subtraction with a toy mango cart. Children fill crates to multiply, share a basket equally to divide, and sell mangoes to subtract. Four market days, three levels and a free mode up to 100. Switches between English, Tagalog, Portuguese and Spanish. Also: times tables, maths game.">
 <meta name="description" content="A free game about multiplication, division and subtraction for children aged 7 and 8, in English, Tagalog, Portuguese and Spanish.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="../icon-192.png">
 <meta name="theme-color" content="#7fcf8a" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#12332f" media="(prefers-color-scheme:dark)">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Mango Market">
 <style>${styles[0]}</style>
@@ -84,6 +83,4 @@ ${rd("lang.js")}
 ${rd("game.js")}</script></body></html>
 `;
 writeFileSync(new URL("../index.html", import.meta.url), html);
-// a new build gets a new cache name, so installed copies update themselves
-const version = createHash("sha256").update(html).digest("hex").slice(0, 10);
-writeFileSync(new URL("../sw.js", import.meta.url), rd("sw.js").replace("VERSION", version)); console.log("Built index.html,", html.length, "characters");
+console.log("Built index.html,", html.length, "characters");

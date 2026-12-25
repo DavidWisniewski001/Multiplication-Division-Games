@@ -6,19 +6,18 @@ Juegos de navegador que ayudan a los niños a aprender a multiplicar, dividir y 
 
 ## Mercado de Mangos
 
-![Un carrito de juguete con cajas de mangos](mango-market/preview-es.png)
+![El vendedor y la abuela junto al carrito de mangos, con cuatro cajas que se llenan](mango-market/preview-es.png)
 
-Un carrito de mercado de juguete enseña a multiplicar, repartir y quitar. Los niños llenan cajas para multiplicar, reparten una canasta por igual para dividir y venden mangos para restar. Cada parte de la frase está encima de su parte de la cuenta. Hecho para niños de 7 y 8 años.
+Un juego de entregas en 3D para niños de 7 y 8 años. Empuja el carrito de mangos por el pueblo de la isla, sigue la flecha hasta cada casa, escuela y tienda, y resuelve el pedido allí. Los niños llenan cajas para multiplicar, reparten una canasta por igual para dividir y venden mangos para restar.
 
-**[Mira el video](mango-market/promo/es/mango-market-video.mp4)** · [Videos e imágenes para compartir](mango-market/promo/README.md)
-
-- Español, inglés, tagalo y portugués de Brasil, con un selector en la parte de arriba
-- Cuatro días de mercado con cinco clientes cada uno: llenar (×), repartir (÷), vender (−) y mezclado
+- Español, inglés, tagalo y portugués de Brasil, con un selector al inicio
+- Cuatro tipos de día: llenar (×), repartir (÷), vender (−) y mezclado
 - Tres niveles, con cuentas nuevas cada vez
-- Modo "Mis números" para cuentas hasta 10 × 10, 100 ÷ 10 o restas desde 100
-- Los pasos quedan escritos, como 52, 42, 40, 35
-- Decoraciones y colores para ganar
-- Sin cronómetro, sin rachas y sin perder puntos
+- Una carrera de dos minutos para quienes ya ven fáciles las cuentas
+- Monedas para recoger, y toldos, sombreros, faroles, un loro y un gato para comprar
+- Nadie se va si el niño tarda, y nunca se quitan monedas
+
+Las [imágenes y videos para compartir](mango-market/promo/README.md) muestran la primera versión del juego, con un dibujo plano. Sigue en [mango-market/classic](mango-market/classic) para dispositivos que no pueden mostrar 3D.
 
 ## Cómo jugar
 
@@ -36,15 +35,15 @@ Hazlo una vez con internet. Después, el juego funciona sin él.
 
 El juego instalado se actualiza solo la próxima vez que se abre con internet.
 
-### Trabaja un día en el mercado
+### Entrega los mangos
 
-1. Pulsa **Día de mercado** y elige un nivel y un día.
-2. Lee en voz alta la frase de arriba.
-3. Pulsa **¡Ya!** y mira los mangos. Para dar un paso a la vez, toca el dibujo.
-4. Escribe la respuesta y pulsa **Revisar**, o toca una de las tres respuestas. También puedes adivinar antes.
-5. Si todavía no es correcta, cuenten juntos las cajas y prueba otra vez. No se pierde nada.
-6. Si es correcta, el carrito gana una decoración. Pulsa **¡Siguiente, por favor!**
-7. Después de cinco clientes el día termina y ganas un color nuevo. Es un buen momento para descansar.
+1. Elige un día y un nivel y pulsa **Empezar las entregas**.
+2. Arrastra en cualquier lugar para empujar el carrito o usa las flechas del teclado. Sigue la flecha roja y el mapa hasta el círculo. Recoge monedas en el camino.
+3. El carrito se estaciona solo. Lee lo que quiere el cliente.
+4. Escribe la respuesta y pulsa el botón verde. Hacer la cuenta en tu cabeza da monedas extra.
+5. ¿No sabes? Toca las cajas, la canasta o los mangos para hacerlo paso a paso.
+6. Si todavía no es correcta, se cuentan los mangos juntos y pruebas otra vez.
+7. Después de seis entregas el día termina. Es un buen momento para descansar.
 
 | Nivel | × y ÷ | − |
 |---|---|---|
@@ -52,18 +51,12 @@ El juego instalado se actualiza solo la próxima vez que se abre con internet.
 | 2 | Tablas del 3, del 4 y del 6 | Números de dos cifras hasta 60 |
 | 3 | Tablas del 6, del 7, del 8 y del 9 | Números de dos cifras hasta 100 |
 
-### Usa tus propios números
-
-1. Pulsa **Mis números** y luego **× Llenar**, **÷ Repartir** o **− Vender**.
-2. Elige los dos números con los botones **+** y **−**. Mantén pulsado el botón para ir más rápido.
-3. Pulsa **¡Ya!** Después de multiplicar, **Ahora a repartir** convierte la misma cuenta en una división.
-
 ### Consejos para los adultos
 
 - Pregunta "¿Estamos llenando, repartiendo o vendiendo?" antes de pedir el número.
-- Un día de mercado es suficiente.
+- Ser rápido da una propina mayor, pero solo la Hora pico tiene límite de tiempo.
 - La **Voz** solo lee en voz alta si el dispositivo tiene una voz para ese idioma.
-- Los premios y el progreso se guardan solo en el navegador de ese dispositivo.
+- Las monedas y los premios se guardan solo en el navegador de ese dispositivo.
 
 ## Créditos
 

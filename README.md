@@ -6,19 +6,18 @@ Browser games that help children learn to multiply, divide and subtract. For you
 
 ## Mango Market
 
-![A toy mango cart with crates of mangoes](mango-market/preview.png)
+![A vendor and Lola beside a mango cart, with four crates being filled](mango-market/preview.png)
 
-A toy market cart teaches times, share and take away. Children fill crates to multiply, share a basket equally to divide, and sell mangoes to subtract. Each part of the story sentence sits above its part of the sum. Made for children aged 7 and 8.
+A 3D delivery game for children aged 7 and 8. Push the mango cart around an island town, follow the arrow to each home, school and shop, and work out the order there. Children fill crates to multiply, share a basket equally to divide, and sell mangoes to subtract.
 
-**[Watch the video](mango-market/promo/en/mango-market-video.mp4)** · [Videos and pictures to share](mango-market/promo/README.md)
-
-- English, Tagalog, Brazilian Portuguese and Spanish, with a switch at the top
-- Four market days of five shoppers each: filling (×), sharing (÷), selling (−) and mixed
+- English, Tagalog, Brazilian Portuguese and Spanish, with a switch at the start
+- Four kinds of delivery day: filling (×), sharing (÷), selling (−) and mixed
 - Three levels, with new sums every time
-- "My numbers" mode for any sum up to 10 × 10, 100 ÷ 10, or 100 take away
-- The steps are written down as they happen, such as 52, 42, 40, 35
-- Decorations and paint colours to win
-- No timers, streaks or lost points
+- A two-minute rush for children who find the sums easy
+- Coins to collect, and canopies, hats, lanterns, a parrot and a cat to buy
+- Nobody leaves if a child is slow, and coins are never taken away
+
+[Pictures and videos to share](mango-market/promo/README.md) show the first version of the game, which had a flat picture. It is still in [mango-market/classic](mango-market/classic) for devices that cannot show 3D.
 
 ## How to play
 
@@ -36,15 +35,15 @@ Do this once with internet. After that the game works without it.
 
 An installed game updates itself the next time it is opened with internet.
 
-### Work a market day
+### Deliver the mangoes
 
-1. Press **Market day**, then choose a level and a day.
-2. Read the sentence at the top aloud.
-3. Press **Go!** and watch the mangoes. To do one step at a time, tap the picture.
-4. Type the answer and press **Check**, or tap one of the three answer buttons. You can also type a guess before anything moves.
-5. If the answer is not right yet, count the crates together and try again. Nothing is lost.
-6. If the answer is right, the cart wins a decoration. Press **Next, please!**
-7. After five shoppers the day ends and you win a new paint colour. This is a good place to rest.
+1. Choose a day and a level, then press **Start the deliveries**.
+2. Drag anywhere to push the cart, or use the arrow keys. Follow the red arrow and the map to the ring. Pick up coins on the way.
+3. The cart parks by itself. Read what the shopper wants.
+4. Type the answer and press the green tick. Working it out in your head earns extra coins.
+5. Not sure? Tap the crates, the basket or the mangoes to do it step by step.
+6. If the answer is not right yet, the mangoes are counted together and you try again.
+7. After six deliveries the day ends. This is a good time to rest.
 
 | Level | × and ÷ | − |
 |---|---|---|
@@ -52,19 +51,13 @@ An installed game updates itself the next time it is opened with internet.
 | 2 | Tables of 3, 4 and 6 | Two-digit numbers up to 60 |
 | 3 | Tables of 6, 7, 8 and 9 | Two-digit numbers up to 100 |
 
-### Use your own numbers
-
-1. Press **My numbers**, then **× Fill**, **÷ Share** or **− Sell**.
-2. Set the two numbers with the **+** and **−** buttons. Hold a button down to go faster.
-3. Press **Go!** After multiplying, **Now share them** turns the same sum into a division.
-
 ### Tips for grown-ups
 
 - Ask, "Are we filling, sharing or selling?" before asking for the number.
-- One market day is plenty.
-- **Voice** reads aloud only if the device has a voice for that language. Many devices have no Tagalog voice, so read the sentences together.
-- Prizes and progress are saved only in the browser on that device.
+- Being quick earns a bigger tip, but there is no time limit outside the rush.
+- **Voice** reads aloud only if the device has a voice for that language.
+- Coins and prizes are saved only in the browser on that device.
 
 ## Credits
 
-The Andika and Lilita One fonts are embedded in the page under the SIL Open Font License. The drawing uses parts of Anatomy by Ryan, under the MIT License; see [NOTICE.md](NOTICE.md).
+The 3D cart, vendor and mangoes were supplied by David Wisniewski. 3D graphics use [three.js](https://threejs.org), under the MIT License. The Andika and Lilita One fonts are embedded in the page under the SIL Open Font License. The picture version uses parts of Anatomy by Ryan, under the MIT License; see [NOTICE.md](NOTICE.md).

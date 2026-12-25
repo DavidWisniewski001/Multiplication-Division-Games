@@ -6,19 +6,18 @@ Jogos de navegador que ajudam as crianças a aprender a multiplicar, dividir e s
 
 ## Feira das Mangas
 
-![Um carrinho de brinquedo com caixas de mangas](mango-market/preview-pt-BR.png)
+![O vendedor e a vovó ao lado do carrinho de mangas, com quatro caixas sendo enchidas](mango-market/preview-pt-BR.png)
 
-Um carrinho de feira de brinquedo ensina a multiplicar, repartir e tirar. As crianças enchem caixas para multiplicar, repartem um cesto igualmente para dividir e vendem mangas para subtrair. Cada parte da frase fica acima da sua parte da conta. Feito para crianças de 7 e 8 anos.
+Um jogo de entregas em 3D para crianças de 7 e 8 anos. Empurre o carrinho de mangas pela cidade da ilha, siga a seta até cada casa, escola e loja e resolva o pedido ali. As crianças enchem caixas para multiplicar, repartem um cesto igualmente para dividir e vendem mangas para subtrair.
 
-**[Assista ao vídeo](mango-market/promo/pt-BR/mango-market-video.mp4)** · [Vídeos e imagens para compartilhar](mango-market/promo/README.md)
-
-- Português do Brasil, inglês, tagalo e espanhol, com um seletor no alto da página
-- Quatro dias de feira com cinco clientes cada: encher (×), repartir (÷), vender (−) e misturado
+- Português do Brasil, inglês, tagalo e espanhol, com um seletor no início
+- Quatro tipos de dia: encher (×), repartir (÷), vender (−) e misturado
 - Três níveis, com contas novas a cada vez
-- Modo "Meus números" para contas até 10 × 10, 100 ÷ 10 ou subtrações a partir de 100
-- Os passos aparecem escritos, como 52, 42, 40, 35
-- Decorações e cores para ganhar
-- Sem cronômetro, sem sequências e sem perder pontos
+- Uma corrida de dois minutos para quem já acha as contas fáceis
+- Moedas para pegar, e toldos, chapéus, lanternas, um papagaio e um gato para comprar
+- Ninguém vai embora se a criança demorar, e moedas nunca são tiradas
+
+As [imagens e vídeos para compartilhar](mango-market/promo/README.md) mostram a primeira versão do jogo, com uma figura plana. Ela continua em [mango-market/classic](mango-market/classic) para aparelhos que não mostram 3D.
 
 ## Como jogar
 
@@ -36,15 +35,15 @@ Faça isto uma vez com internet. Depois, o jogo funciona sem ela.
 
 O jogo instalado se atualiza sozinho na próxima vez que for aberto com internet.
 
-### Trabalhe um dia na feira
+### Entregue as mangas
 
-1. Aperte **Dia de feira** e escolha um nível e um dia.
-2. Leia em voz alta a frase no alto da página.
-3. Aperte **Já!** e veja as mangas. Para dar um passo de cada vez, toque na figura.
-4. Digite a resposta e aperte **Conferir**, ou toque em uma das três respostas. Você também pode dar um palpite antes.
-5. Se ainda não acertou, contem as caixas juntos e tente de novo. Nada se perde.
-6. Se acertou, o carrinho ganha uma decoração. Aperte **Próximo, por favor!**
-7. Depois de cinco clientes o dia termina e você ganha uma cor nova. É um bom momento para descansar.
+1. Escolha um dia e um nível e aperte **Começar as entregas**.
+2. Arraste em qualquer lugar para empurrar o carrinho ou use as setas do teclado. Siga a seta vermelha e o mapa até o círculo. Pegue moedas no caminho.
+3. O carrinho estaciona sozinho. Leia o que o cliente quer.
+4. Digite a resposta e aperte o botão verde. Fazer a conta de cabeça dá moedas extras.
+5. Não tem certeza? Toque nas caixas, no cesto ou nas mangas para fazer passo a passo.
+6. Se ainda não estiver certo, as mangas são contadas juntos e você tenta de novo.
+7. Depois de seis entregas o dia termina. É um bom momento para descansar.
 
 | Nível | × e ÷ | − |
 |---|---|---|
@@ -52,18 +51,12 @@ O jogo instalado se atualiza sozinho na próxima vez que for aberto com internet
 | 2 | Tabuadas do 3, do 4 e do 6 | Números de dois algarismos até 60 |
 | 3 | Tabuadas do 6, do 7, do 8 e do 9 | Números de dois algarismos até 100 |
 
-### Use seus próprios números
-
-1. Aperte **Meus números** e depois **× Encher**, **÷ Repartir** ou **− Vender**.
-2. Escolha os dois números com os botões **+** e **−**. Segure o botão para ir mais rápido.
-3. Aperte **Já!** Depois de multiplicar, **Agora vamos repartir** transforma a mesma conta em uma divisão.
-
 ### Dicas para os adultos
 
 - Pergunte "Estamos enchendo, repartindo ou vendendo?" antes de pedir o número.
-- Um dia de feira é suficiente.
+- Ser rápido dá uma gorjeta maior, mas só a Hora da pressa tem limite de tempo.
 - A **Voz** só lê em voz alta se o aparelho tiver uma voz para aquele idioma.
-- Os prêmios e o progresso ficam salvos só no navegador daquele aparelho.
+- As moedas e os prêmios ficam salvos só no navegador daquele aparelho.
 
 ## Créditos
 

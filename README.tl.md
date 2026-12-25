@@ -6,19 +6,18 @@ Mga laro sa web browser na tumutulong sa mga bata na matuto ng multiplication, d
 
 ## Tindahan ng Mangga
 
-![Laruang kariton na may mga kahon ng mangga](mango-market/preview-tl.png)
+![Ang tindero at si Lola sa tabi ng kariton ng mangga, habang pinupuno ang apat na kahon](mango-market/preview-tl.png)
 
-Isang laruang kariton ang nagtuturo ng ×, ÷ at −. Pinupuno ng mga bata ang mga kahon para mag-multiply, hinahati nang pantay ang laman ng basket para mag-divide, at nagbebenta ng mangga para magbawas. Ang bawat bahagi ng pangungusap ay nasa itaas ng katapat nitong numero. Para ito sa mga batang 7 at 8 taong gulang.
+Isang 3D na laro ng paghahatid para sa mga batang 7 at 8 taong gulang. Itulak ang kariton sa buong isla, sundan ang arrow papunta sa bawat bahay, paaralan at tindahan, at sagutin ang order doon. Pinupuno ang mga kahon para mag-multiply, hinahati nang pantay ang laman ng basket para mag-divide, at nagbebenta ng mangga para magbawas.
 
-**[Panoorin ang video](mango-market/promo/tl/mango-market-video.mp4)** · [Mga video at larawang maibabahagi](mango-market/promo/README.md)
-
-- Tagalog, English, Portuguese ng Brazil at Spanish, at mapipili ang wika sa itaas
-- Apat na araw ng tinda na may tig-limang mamimili: punuin (×), hatiin (÷), benta (−) at halo-halo
+- Tagalog, English, Portuguese ng Brazil at Spanish, at mapipili ang wika sa simula
+- Apat na uri ng araw: punuin (×), hatiin (÷), magbenta (−) at halo-halo
 - Tatlong antas, at bago ang mga numero sa bawat laro
-- "Numero ko" para sa hanggang 10 × 10, 100 ÷ 10, o pagbabawas mula sa 100
-- Isinusulat ang bawat hakbang, gaya ng 52, 42, 40, 35
-- May mga dekorasyon at kulay na mapapanalunan
-- Walang orasan, at walang nababawas na puntos
+- Dalawang minutong Mabilisan para sa mga batang nadadalian na
+- May mga baryang mapupulot, at mga bubong, sombrero, parol, loro at pusa na mabibili
+- Walang umaalis kahit mabagal ang bata, at hindi nababawasan ang barya
+
+Ang [mga larawan at video](mango-market/promo/README.md) ay mula sa unang bersyon ng laro, na may patag na larawan. Nasa [mango-market/classic](mango-market/classic) pa rin ito para sa mga device na hindi kaya ang 3D.
 
 ## Paano maglaro
 
@@ -36,15 +35,15 @@ Gawin ito nang isang beses habang may internet. Pagkatapos, gagana ang laro kahi
 
 Kusang nag-a-update ang naka-install na laro sa susunod na buksan ito nang may internet.
 
-### Magtinda sa palengke
+### Ihatid ang mga mangga
 
-1. Pindutin ang **Araw ng tinda**, saka pumili ng antas at ng araw.
-2. Basahin nang malakas ang pangungusap sa itaas.
-3. Pindutin ang **Sige!** at panoorin ang mga mangga. Pindutin ang larawan para gawin ang isang hakbang.
-4. I-type ang sagot at pindutin ang **Suriin**, o pumili sa tatlong sagot. Puwede ring manghula bago gumalaw ang mga mangga.
-5. Kung hindi pa tama, sabay na bilangin ang mga kahon at subukan ulit. Walang nawawala.
-6. Kung tama, may dekorasyon ang kariton. Pindutin ang **Susunod po!**
-7. Pagkatapos ng limang mamimili, tapos na ang araw at may bago kang kulay. Magandang oras ito para magpahinga.
+1. Pumili ng araw at antas, saka pindutin ang **Simulan ang paghahatid**.
+2. I-drag kahit saan para itulak ang kariton, o gamitin ang arrow keys. Sundan ang pulang arrow at ang mapa hanggang sa bilog. Pulutin ang mga barya sa daan.
+3. Kusang paparada ang kariton. Basahin ang gusto ng mamimili.
+4. I-type ang sagot at pindutin ang berdeng tsek. May dagdag na barya kapag sinagot mo ito sa isip.
+5. Hindi sigurado? Pindutin ang mga kahon, ang basket o ang mga mangga para gawin ito nang paisa-isang hakbang.
+6. Kung hindi pa tama, sabay na bibilangin ang mga mangga at susubok ka ulit.
+7. Pagkatapos ng anim na paghahatid, tapos na ang araw. Magandang oras ito para magpahinga.
 
 | Antas | × at ÷ | − |
 |---|---|---|
@@ -52,18 +51,12 @@ Kusang nag-a-update ang naka-install na laro sa susunod na buksan ito nang may i
 | 2 | Table ng 3, 4 at 6 | Mga numerong may dalawang digit, hanggang 60 |
 | 3 | Table ng 6, 7, 8 at 9 | Mga numerong may dalawang digit, hanggang 100 |
 
-### Gamitin ang sarili mong numero
-
-1. Pindutin ang **Numero ko**, saka ang **× Punuin**, **÷ Hatiin** o **− Magbenta**.
-2. Itakda ang dalawang numero gamit ang **+** at **−**. Diinan nang matagal ang button para bumilis.
-3. Pindutin ang **Sige!** Pagkatapos mag-multiply, gagawing division ng **Hatiin naman natin** ang parehong mga numero.
-
 ### Para sa nakatatanda
 
 - Itanong muna, "Pinupuno ba, hinahati, o ibinebenta?" bago itanong ang bilang.
-- Sapat na ang isang araw ng tinda.
-- Gagana lang ang **Boses** kung may boses ang device para sa wikang iyon. Maraming device ang walang boses na Tagalog, kaya sabay na lang basahin ang mga pangungusap.
-- Sa browser lang ng device na iyon nase-save ang mga premyo.
+- Mas malaki ang tip kapag mabilis, pero walang limitasyon sa oras maliban sa Mabilisan.
+- Gagana lang ang **Boses** kung may boses ang device para sa wikang iyon.
+- Sa browser lang ng device na iyon nase-save ang mga barya at premyo.
 
 ## Pagkilala
 

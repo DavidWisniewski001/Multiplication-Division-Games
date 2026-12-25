@@ -4,7 +4,7 @@ import sys
 import segno
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-D=Path(__file__).resolve().parents[1]; OUT=D/"promo"; U=(D/"index.html").as_uri()
+D=Path(__file__).resolve().parents[1]; OUT=D.parent/"promo"; U=(D/"index.html").as_uri()
 URL="davidwisniewski001.github.io/<br>Multiplication-Division-Games"
 QR=segno.make("https://davidwisniewski001.github.io/Multiplication-Division-Games/",error="m").svg_inline(scale=1,border=3,dark="#17283a",light="#fff",omitsize=True)
 T={

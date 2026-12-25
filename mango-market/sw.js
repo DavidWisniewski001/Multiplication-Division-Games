@@ -1,6 +1,6 @@
-// Keeps a copy of the game on the device, so it opens with no internet. Built from source/sw.js.
-const CACHE = "mango-market-ebc3b223aa";
-const FILES = ["./", "index.html", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-mask.png"];
+// Keeps a copy of the game on the device, so it opens with no internet. Change VERSION whenever a game file changes.
+const VERSION = "3d-1", CACHE = "mango-market-" + VERSION;
+const FILES = ["./", "index.html", "fonts.css", "three.min.js", "lang.js", "math.js", "world.js", "town.js", "game.js", "manifest.webmanifest", "icon-180.png", "icon-192.png", "icon-512.png", "icon-mask.png", "classic/index.html"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
 });

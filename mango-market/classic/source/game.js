@@ -347,7 +347,7 @@ needle(); lay(); text(); if (document.fonts) document.fonts.ready.then(text);
 /* ---- install on a phone, tablet or computer, then play with no internet ---- */
 if (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1") {
   if ("serviceWorker" in navigator && window === window.top) {
-    navigator.serviceWorker.register("sw.js").then(() => navigator.serviceWorker.ready).then(() => { offline = true; text(); }).catch(() => {});
+    navigator.serviceWorker.register("../sw.js").then(() => navigator.serviceWorker.ready).then(() => { offline = true; text(); }).catch(() => {});
     if (navigator.storage && navigator.storage.persist && home) navigator.storage.persist().catch(() => {});
   }
 }
